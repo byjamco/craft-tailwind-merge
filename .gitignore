@@ -3,5 +3,6 @@
 *.log
 *Thumbs.db
 .env
+.sublime
 /node_modules
 /vendor
